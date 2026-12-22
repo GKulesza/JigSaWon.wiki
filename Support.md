@@ -1,9 +1,11 @@
 # Support
 
+**English** · [Polski](Pomoc)
+
 This page is the public support site for JigSawOn.
 
 <p align="center">
-  <img src="images/plansza.png" alt="JigSawOn puzzle board" width="640">
+  <img src="images/en/plansza.png" alt="JigSawOn puzzle board" width="640">
 </p>
 
 ## In the game
@@ -27,13 +29,13 @@ Open **Settings → About**. There you will find:
 | Own MP3 will not attach | Use an MP3 up to 20 MB. For an own photo, save the crop first |
 | Music is silent | Check **No music**, the volume slider, and the device silent switch |
 | Scores disappeared | Scores stay with the nickname on this device. Clearing app data removes them |
-| Purchase did not unlock | Use **Restore** on the parent sheet, with the same Apple or Google account |
+| Purchase did not unlock | Use **Restore purchase** on the parent sheet, with the same Apple or Google account |
 | Need a clean start | Delete the app or clear its data, then delete exported ZIP files |
 
 ## Delete local data
 
 1. In the gallery, remove own photos you no longer want.
-2. In **Who is playing?**, remove nicknames you no longer need.
+2. In **Who’s playing?**, remove nicknames you no longer need.
 3. To erase the whole local collection, scores and settings, clear the app or site data in system settings.
 4. Delete ZIP files you exported or shared.
 

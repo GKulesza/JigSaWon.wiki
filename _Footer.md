@@ -1,1 +1,1 @@
-JigSawOn · studio etaosin · [Privacy Policy](Privacy-Policy) · [Safety](Safety) · [Rules](Rules) · [Support](Support)
+JigSawOn · studio etaosin · [English](Home) · [Polski](Start) · [Privacy Policy](Privacy-Policy) · [Polityka prywatności](Polityka-prywatnosci) · [Support](Support) · [Pomoc](Pomoc)

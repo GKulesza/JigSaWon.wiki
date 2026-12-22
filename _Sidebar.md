@@ -1,3 +1,5 @@
+**English** · [Polski](Start)
+
 **JigSawOn**
 
 - [Home](Home)
@@ -13,3 +15,16 @@
 - [Rules](Rules)
 - [For parents](For-Parents)
 - [Support](Support)
+
+**Polski** · [English](Home)
+
+- [Start](Start)
+- [Jak grać](Jak-grac)
+- [Obrazki i kolekcja](Obrazki-i-kolekcja)
+- [Muzyka](Muzyka)
+- [Gracze, ranking i nagrody](Gracze-ranking-i-nagrody)
+- [Polityka prywatności](Polityka-prywatnosci)
+- [Bezpieczeństwo](Bezpieczenstwo)
+- [Zasady](Zasady)
+- [Dla rodziców](Dla-rodzicow)
+- [Pomoc](Pomoc)

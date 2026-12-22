@@ -1,9 +1,11 @@
 # Safety
 
+**English** · [Polski](Bezpieczenstwo)
+
 JigSawOn is a family puzzle game. It has no chat, no public profiles, no ads and no social feed. These notes help parents, reviewers and players keep it that way.
 
 <p align="center">
-  <img src="images/start.png" alt="Welcome screen with Play button" width="640">
+  <img src="images/en/start.png" alt="Welcome screen with Play button" width="640">
 </p>
 
 ## For children
@@ -15,7 +17,7 @@ JigSawOn is a family puzzle game. It has no chat, no public profiles, no ads and
 
 ## Photos and files
 
-- **Own photo** opens the system picker. The game sees only the picture you choose.
+- **My photo** opens the system picker. The game sees only the picture you choose.
 - After a finished round, the game can save a square crop in its own storage. The original photo is not rewritten.
 - A saved crop can include faces, homes or documents if those were in the photo. Choose pictures that are safe to keep on the device.
 - **Add MP3** copies a music file you pick. Only add files you have the right to use.

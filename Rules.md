@@ -1,5 +1,7 @@
 # Rules
 
+**English** · [Polski](Zasady)
+
 These rules apply to the JigSawOn app, this wiki and packs you export from the game.
 
 ## Play

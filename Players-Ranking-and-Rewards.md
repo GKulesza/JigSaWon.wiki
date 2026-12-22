@@ -1,12 +1,14 @@
 # Players, ranking and rewards
 
+**English** · [Polski](Gracze-ranking-i-nagrody)
+
 JigSawOn is a solo game on one device. Several people can keep separate nicknames, scores and toy shelves.
 
 ## Players
 
 Tap the name at the top of the board to choose or add a player. Use a **nickname**, not a real full name. After an update, the game starts with the last saved nickname.
 
-In **Who is playing?** / **Kto gra?**, the bin removes a player after confirmation. That player’s times and name stay in the ranking.
+In **Who’s playing?**, the bin removes a player after confirmation. That player’s times and name stay in the ranking.
 
 ## TOP 100
 
@@ -19,10 +21,10 @@ The ranking never leaves the device.
 ## Toy shelf
 
 <p align="center">
-  <img src="images/nagrody.png" alt="Reward shelf with duck toys, a crown and a diamond for a 2 by 2 board" width="640">
+  <img src="images/en/nagrody.png" alt="Prize shelf with duck toys, a crown and a diamond for a 3 by 3 board" width="640">
 </p>
 
-Open **trophy → Rewards**, or tap the toy on the result screen. Each of the 224 illustrations has its own figurine. A saved photo earns a framed miniature. Deleting the photo replaces it with the mascot.
+Open **TOP 100 → Prizes**, or tap the toy on the result screen. Each of the 224 illustrations has its own figurine. A saved photo earns a framed miniature. Deleting the photo replaces it with the mascot.
 
 | Board | Toy · 1 puzzle piece | Crown · 2 pieces | Gold and diamond · 3 pieces |
 | --- | --- | --- | --- |
